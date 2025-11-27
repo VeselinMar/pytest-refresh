@@ -1,0 +1,77 @@
+# =========================================
+# Python / Pytest / Playwright Project
+# .gitignore
+# =========================================
+
+# --- Python bytecode ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Pytest cache ---
+.pytest_cache/
+
+# --- Coverage reports ---
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# --- Pytest HTML reports ---
+report.html
+reports/
+*.log
+
+# --- Playwright ---
+# Browser binaries downloaded via `playwright install`
+playwright/.cache/
+playwright/.local-browsers/
+# Playwright test artifacts (videos, screenshots, traces)
+test-results/
+playwright-report/
+*.zip
+
+# --- Jupyter / IPython ---
+.ipynb_checkpoints/
+
+# --- Build / distribution ---
+build/
+dist/
+*.egg-info/
+*.egg
+
+# --- Logs ---
+*.log
+
+# --- Environment variables ---
+.env
+.env.*
+
+# --- Editor / IDE files ---
+# VSCode
+.vscode/
+# PyCharm / JetBrains
+.idea/
+# Other editors
+*.swp
+*.swo
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Node-related (if using Playwright Test or UI tools) ---
+node_modules/
+
+# --- Temporary files ---
+*.tmp
+*.temp
+*.bak
+*.old
